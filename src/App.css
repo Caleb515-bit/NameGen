@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffffff 0%, #e8f5e9 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* The Main Container Card */
+.mainCon {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 420px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.mainCon:hover {
+  transform: translateY(-5px);
+}
+
+.personImage {
+  height: 140px;
+  background-color: #a5d6a7; 
+  position: relative;
+  flex-shrink: 0;
+}
+
+.personImage::after {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  left: 32px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: 4px solid #ffffff;
+  background-image: inherit; 
+  background-size: cover;
+  background-position: center;
+}
+/* Information Container */
+.informationContainer {
+  padding: 60px 32px 24px 32px; 
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Individual Data Rows */
+.informationContainer div {
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 8px;
+}
+
+.informationContainer div:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Text Styling */
+.informationContainer p {
+  color: #4e5561;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Label Styling (the spans) */
+.informationContainer span {
+  font-weight: 600;
+  color: #2e7d32; 
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  width: 90px; 
+}
+
+/* --- Button Styling --- */
+.mainCon > div:last-child {
+  padding: 0 32px 32px 32px;
+  display: flex;
+  justify-content: center;
+}
+
+button {
+  width: 100%;
+  padding: 12px 24px;
+  background-color: #2e7d32; 
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.2);
+}
+
+/* Interactive states */
+button:hover {
+  background-color: #1b5e20; 
+}
+
+button:active {
+  transform: scale(0.98); 
+}
